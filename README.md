@@ -1,273 +1,349 @@
 <div align="center">
 
+# Areli Flores
 
-# 👩‍💻 Hi, I'm Areli Flores
+### Full Stack Software Developer
 
+**Enterprise Software · AI Integration · Process Automation · UX/UI**
 
-### Full Stack Developer • Enterprise Systems • AI & Automation
+<br>
 
+> Building software around real processes, real users, and real business needs.
 
-I build software that transforms real business processes into  
-**secure, scalable and user-friendly digital solutions.**
+<br>
 
-
-<p>
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=22&pause=2200&color=4F8EF7&center=true&vCenter=true&width=720&lines=Full+Stack+Software+Developer;Laravel+%2B+React+Developer;Enterprise+Systems;AI+%26+Automation;Identity+Verification+Systems;Building+Software+for+Real+Processes" />
-</p>
-
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=19&pause=1800&color=4F8EF7&center=true&vCenter=true&width=720&lines=Full+Stack+Software+Development;Enterprise+Systems+%26+Automation;Laravel+%2B+React;AI+Integration;Turning+Processes+Into+Software" />
 
 </div>
 
-
 ---
 
+## `01` — Profile
 
-# 🚀 About Me
+I'm a **Full Stack Software Developer** focused on designing and developing software for real operational environments.
 
-
-I'm a **Full Stack Software Developer** focused on building systems for real operational environments.
-
-
-My work goes beyond creating interfaces. I design complete solutions that connect:
-
-
-**Business Logic → Backend → Database → Frontend → Automation → User Experience**
-
-
-I enjoy understanding how a real process works, identifying what can be improved, and turning it into structured, maintainable software.
-
-
-### 💡 What I Build
-
-
-- 🏢 Enterprise & Internal Web Applications
-- 👥 Human Resources Systems
-- ⏱️ Attendance & Workforce Management
-- 🏭 Production & Operational Systems
-- 🔐 Authentication & Identity Verification
-- 🤖 AI-Assisted Solutions
-- ⚙️ Workflow Automation
-- 📊 Reports & Data Management
-- 🎨 Modern Responsive Interfaces
-
-
----
-
-
-# 🎯 Current Focus
-
+I work across the complete development cycle — from understanding a process and structuring its data to implementing business logic, interfaces, permissions, automation, and reporting.
 
 ```text
-Enterprise Software
-       +
-Artificial Intelligence
-       +
-Automation
-       +
-User Experience
-       ↓
-Real Business Solutions
-Enterprise Software Architecture
-AI Integration
-Computer Vision
-Identity Verification
-Process Automation
-Secure Authentication
-Backend Architecture
-UX/UI Engineering
-Data Management
-🛠 Tech Stack
-Frontend
-<p>
+REAL PROCESS
+     │
+     ▼
+ANALYSIS
+     │
+     ▼
+ARCHITECTURE
+     │
+     ├──────── Backend
+     ├──────── Database
+     ├──────── Frontend
+     ├──────── Security
+     └──────── Automation
+                │
+                ▼
+         SOFTWARE SOLUTION
+```
 
+My goal is simple:
 
+**Build software that makes complex processes easier to manage.**
 
+---
 
+## `02` — What I Work On
 
+<table>
+<tr>
+<td width="50%" valign="top">
 
+### Enterprise Systems
 
+Internal platforms designed around actual organizational workflows.
 
+* Human Resources
+* Production
+* Maintenance
+* Employee Management
+* Internal Operations
+* Reports & Records
 
+</td>
+<td width="50%" valign="top">
 
-</p>
-Backend
-<p>
+### Intelligent Solutions
 
+Technology applied where it can reduce manual work or improve a process.
 
+* Process Automation
+* Computer Vision
+* Document Analysis
+* Identity Verification
+* AI Integration
+* Data Processing
 
+</td>
+</tr>
 
+<tr>
+<td width="50%" valign="top">
 
+### Secure Applications
 
-</p>
-Languages
-<p>
+Systems where access, identity, and information integrity matter.
 
+* Authentication
+* Role-Based Access
+* Permission Management
+* Identity Workflows
+* Secure Data Handling
 
+</td>
+<td width="50%" valign="top">
 
+### User Experience
 
+Interfaces designed for people who use software as part of their daily work.
 
+* Responsive Interfaces
+* Operational Workflows
+* Clear Information Hierarchy
+* Accessible Interactions
+* Functional UI/UX
 
+</td>
+</tr>
+</table>
 
+---
 
-</p>
-Data & Cloud
-<p>
-
-
-
-
-
-
-</p>
-Tools
-<p>
-
-
-
-
-
-
-
-
-</p>
-🧠 Areas I'm Exploring
-<p>
-
-
-
-
-
-
-
-
-</p>
-
-I am especially interested in applying AI where it provides
-real operational value, rather than adding it just as a feature.
-
-⭐ Featured Projects
-🏭 Enterprise Management Systems
-
-Development of internal platforms designed to digitalize and improve business operations.
-
-Areas Covered
-Human Resources
-Production
-Attendance
-Maintenance
-Inventory
-Employee Management
-Operational Reports
-Role-Based Access
-Internal Workflows
-
-Stack
-
-Laravel React Inertia.js TailwindCSS MySQL
-
-🪪 Identity Verification System
-
-Development of an identity-validation workflow focused on privacy, security and local processing.
-
-Features
-Official Document Capture
-Front & Back Document Validation
-Camera Integration
-Image Quality Analysis
-Document Boundary Detection
-Selfie Verification
-Liveness Workflow
-Identity Data Validation
-Secure Document Storage
-
-Stack
-
-Laravel React Computer Vision OpenCV SQLite
-
-⏱️ Attendance Management Platform
-
-Digital attendance system designed to manage employee records and operational schedules.
-
-Features
-Employee Attendance
-Entry & Exit Records
-Role-Based Permissions
-Evidence Management
-Advanced Filtering
-Biweekly Reports
-Data Export
-Authentication
-
-Stack
-
-React Firebase Auth Firestore
-
-🤖 AI & Intelligent Systems
-
-Exploring and developing AI-driven solutions for:
-
-👁️ Computer Vision
-📄 Document Analysis
-🎙️ Speech Processing
-🧠 Intelligent Classification
-⚙️ Workflow Automation
-📊 Decision Support
-🔄 Data Processing
-
-My goal is to integrate AI into systems where it can
-reduce manual work and improve decision-making.
-
-🏗️ How I Approach Software
-Understand the Problem
-        ↓
-Analyze the Process
-        ↓
-Design the Architecture
-        ↓
-Build the Solution
-        ↓
-Automate Repetitive Work
-        ↓
-Validate with Real Users
-        ↓
-Improve & Optimize
-Principles
-
-✔ Clean & Maintainable Code
-✔ Clear Business Logic
-✔ Secure Access & Permissions
-✔ Scalable Architecture
-✔ Functional UX/UI
-✔ Automation Where It Adds Value
-✔ Software Designed Around Real Users
-
-📚 Currently Learning
-🧠 Artificial Intelligence
-👁️ Computer Vision
-🏗️ Software Architecture
-🔐 Application Security
-⚙️ Automation
-📱 Multiplatform Development
-🎨 UX/UI
-📊 Data Processing
-💭 Developer Mindset
-
-I don't just want to make software that works.
-
-I want to understand why it exists, who uses it, and how it can make a process better.
-
-📫 Let's Connect
-
-📍 Mexico 🇲🇽
-
-💻 Full Stack Software Development
-🤖 AI & Automation
-🏢 Enterprise Systems
-⚙️ Process Automation
-
-Open to learning, collaborating and building software that solves real problems.
+## `03` — Technology
 
 <div align="center">
-💙 My Philosophy
-Understand the process. Build the solution. Automate what can be improved.
-</div> ```
+
+### Core Stack
+
+<img src="https://skillicons.dev/icons?i=laravel,react,php,js,python,tailwind,vite,mysql,sqlite,firebase" />
+
+<br><br>
+
+### Development & Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,vscode" />
+
+</div>
+
+<br>
+
+```text
+Frontend       React · Inertia.js · Tailwind CSS · Vite
+Backend        Laravel · FastAPI · NestJS
+Languages      PHP · JavaScript · Python · SQL
+Data           MySQL · SQLite · Firestore
+Tools          Git · GitHub · Docker · VS Code
+```
+
+---
+
+## `04` — Selected Work
+
+### Identity Verification Platform
+
+A privacy-focused identity verification workflow designed to validate users through document and biometric processes.
+
+```text
+DOCUMENT CAPTURE
+       ↓
+IMAGE VALIDATION
+       ↓
+DOCUMENT ANALYSIS
+       ↓
+IDENTITY DATA
+       ↓
+SELFIE / LIVENESS
+       ↓
+VERIFICATION
+```
+
+**Key areas**
+
+`Document Capture` · `Computer Vision` · `Identity Validation` · `Authentication` · `Secure Storage`
+
+**Stack**
+
+`Laravel` `React` `SQLite` `Computer Vision`
+
+---
+
+### Enterprise Operations Systems
+
+Internal software developed to organize and digitalize operational processes.
+
+```text
+ORGANIZATION
+│
+├── PEOPLE
+│   ├── Employees
+│   ├── Human Resources
+│   └── Access Control
+│
+├── OPERATIONS
+│   ├── Production
+│   ├── Maintenance
+│   └── Internal Processes
+│
+└── INFORMATION
+    ├── Records
+    ├── Reports
+    └── Operational Data
+```
+
+**Stack**
+
+`Laravel` `React` `Inertia.js` `Tailwind CSS` `MySQL`
+
+---
+
+### Attendance Management System
+
+A digital attendance platform built around employee records, authentication, evidence, permissions, and reporting.
+
+```text
+EMPLOYEE
+    ↓
+AUTHENTICATION
+    ↓
+ATTENDANCE RECORD
+    ↓
+EVIDENCE
+    ↓
+DATA VALIDATION
+    ↓
+REPORTING
+```
+
+**Stack**
+
+`React` `Firebase Authentication` `Firestore`
+
+---
+
+### Process Automation
+
+I also work on converting repetitive manual workflows into structured digital processes.
+
+```text
+Manual Process
+      ↓
+Understand
+      ↓
+Define Rules
+      ↓
+Digitalize
+      ↓
+Automate
+      ↓
+Validate
+      ↓
+Improve
+```
+
+---
+
+## `05` — AI, With a Purpose
+
+I'm interested in Artificial Intelligence as an **engineering tool**, not simply as an additional feature.
+
+```python
+def choose_solution(problem):
+    if ai_adds_real_value(problem):
+        return integrate_ai(problem)
+
+    return build_the_simplest_reliable_solution(problem)
+```
+
+Areas I'm currently exploring:
+
+`Computer Vision` · `Document Analysis` · `Intelligent Classification` · `Automation` · `Decision Support`
+
+---
+
+## `06` — Engineering Principles
+
+```text
+01  Understand the process before building.
+
+02  Keep business logic clear.
+
+03  Design around the user.
+
+04  Automate repetitive work.
+
+05  Protect data and permissions.
+
+06  Prefer maintainable solutions.
+
+07  Improve through real usage.
+```
+
+For me, good software is not defined only by the technologies behind it.
+
+It should be **useful, understandable, maintainable, and aligned with the process it was created to solve.**
+
+---
+
+## `07` — Currently Growing In
+
+<table>
+<tr>
+<td>🏗️ Software Architecture</td>
+<td>🤖 Artificial Intelligence</td>
+</tr>
+<tr>
+<td>👁️ Computer Vision</td>
+<td>🔐 Application Security</td>
+</tr>
+<tr>
+<td>⚙️ Process Automation</td>
+<td>📊 Data Processing</td>
+</tr>
+<tr>
+<td>📱 Multiplatform Development</td>
+<td>🎨 UX/UI Engineering</td>
+</tr>
+</table>
+
+---
+
+## `08` — Developer Mode
+
+```text
+╭──────────────────────────────────────────────╮
+│                                              │
+│   NAME        Areli Flores                   │
+│   ROLE        Full Stack Developer           │
+│   FOCUS       Enterprise Software            │
+│   MODE        Building                       │
+│   LEARNING    Continuous                     │
+│   CURIOSITY   ████████████████████  100%     │
+│                                              │
+╰──────────────────────────────────────────────╯
+```
+
+---
+
+<div align="center">
+
+## Let's Build Something Useful
+
+**Full Stack Development · Enterprise Systems · AI · Automation**
+
+Mexico 🇲🇽
+
+<br>
+
+### `Understand → Design → Build → Automate → Improve`
+
+<br>
+
+*"Technology becomes valuable when it makes a real process better."*
+
+</div>
