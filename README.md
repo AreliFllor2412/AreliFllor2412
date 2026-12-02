@@ -1,77 +1,241 @@
-div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:102D48,100:1E66A8&height=160&text=Areli%20Flores&fontColor=FFFFFF&fontSize=48&fontAlignY=43&desc=Full%20Stack%20Software%20Developer&descAlignY=73&descSize=19" alt="Areli Flores — Full Stack Software Developer" />Enterprise Applications · Software Engineering · Process Automation
-
-Building reliable software for real-world business operations.
-
-Mexico · Web & Mobile Development · Enterprise Systems
-</div>01 / Engineering Profile
-I'm a Full Stack Software Developer focused on enterprise applications, internal platforms, and operational automation. I translate business requirements into maintainable software, combining backend engineering, intuitive interfaces, data management, and system integrations.
-
-My work spans the complete development lifecycle: requirements analysis, architecture, implementation, testing, and continuous improvement.
-02 / Technology Stack
-Domain	Technologies
-Frontend	React · JavaScript · Inertia.js · HTML · CSS · Tailwind CSS · Vite
-Backend	Laravel · PHP · Python · REST APIs
-Mobile	Flutter · Dart · Android
-Data & Cloud	MySQL · SQLite · Firebase · Cloud Firestore
-Tools & Infrastructure	Git · GitHub · VS Code · Visual Studio · IntelliJ IDEA · IIS · Windows · Postman · PowerShell
-
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=laravel,php,react,js,html,css,tailwind,vite,flutter,dart,mysql,sqlite,firebase,python,git,github,vscode&perline=9" alt="Technology stack" />
-</div>03 / Selected Engineering Experience
-System	Scope & Engineering Focus	Stack
-Enterprise HR Platform	Employee services, administrative workflows, IT support, evaluations, role-based access and reporting.	Laravel · React · Inertia.js · MySQL
-Manufacturing & Production	Production records, product formulas, manufacturing stations, business rules and operational reporting.	Laravel · PHP · React · MySQL
-Workforce Attendance	Shift management, attendance events, meal breaks, absences and supervisor workflows.	React · Firebase · Firestore
-Mobile Asset Management	Asset scanning, entry and exit records, photographic evidence and API integration.	Flutter · Dart · Laravel
-Digital Identity Verification	Consent, document capture, image validation, OCR-assisted analysis, administrative review and certificates.	Laravel · React · SQLite
-Transportation & Boarding	QR identification, route management, boarding records, capacity monitoring and access control.	Laravel · React · Inertia.js · MySQL
 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:061329,50:0A1D39,100:102B50&height=240&section=header&text=Areli%20Flores&fontSize=62&fontColor=F8FAFC&fontAlignY=40&desc=Full%20Stack%20Software%20Developer&descSize=22&descAlignY=65" alt="Areli Flores — Full Stack Software Developer" />
 
-Project descriptions focus on functionality and engineering scope rather than proprietary implementation details.
+<br>
 
-04 / Software Architecture
-My approach emphasizes separation of responsibilities, modular components, data integrity and maintainability.
+<img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=500&size=18&pause=2500&color=6D9BD0&center=true&vCenter=true&width=650&lines=Engineering+with+purpose.;Designing+with+intention.;Learning+without+limits." alt="Professional philosophy" />
+
+</div>
+
+---
+
+## 01 / About Me
+
+I am a **Full Stack Software Developer based in Mexico**, focused on creating digital solutions for enterprise and industrial environments.
+
+My approach combines analytical thinking, creativity, and technical precision. I enjoy understanding complex problems, questioning existing processes, and designing solutions that make everyday operations more efficient.
+
+Beyond implementation, I am interested in understanding the reasoning behind every technical decision — from application structure to the smallest details of user interaction.
+
+> Curiosity drives my learning. Logic guides my decisions. Creativity shapes my solutions.
+
+---
+
+## 02 / Technology Stack
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### Frontend Engineering
+
+<img src="https://skillicons.dev/icons?i=react,js,ts,html,css,tailwind,vite&theme=dark&perline=7" alt="Frontend technologies" />
+
+React · JavaScript · TypeScript · Inertia.js · Tailwind CSS
+
+</td>
+<td width="50%" valign="top">
+
+#### Backend Engineering
+
+<img src="https://skillicons.dev/icons?i=laravel,php,python,nodejs&theme=dark" alt="Backend technologies" />
+
+Laravel · PHP · Python · Node.js · REST APIs
+
+</td>
+</tr>
+
+<tr>
+<td valign="top">
+
+#### Mobile Development
+
+<img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio&theme=dark" alt="Mobile technologies" />
+
+Flutter · Dart · Android
+
+</td>
+<td valign="top">
+
+#### Data & Cloud
+
+<img src="https://skillicons.dev/icons?i=mysql,sqlite,postgres,firebase,docker&theme=dark" alt="Database and cloud technologies" />
+
+MySQL · SQLite · PostgreSQL · Firebase · Docker
+
+</td>
+</tr>
+
+<tr>
+<td colspan="2" align="center">
+
+#### Infrastructure & Development Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,idea,powershell,windows&theme=dark" alt="Development tools" />
+
+Git · GitHub · Windows Server · IIS · PowerShell
+
+</td>
+</tr>
+</table>
+
+---
+
+## 03 / Engineering Portfolio
+
+### Manufacturing & Industrial Systems
+
+Development of digital solutions supporting manufacturing operations, production planning, and industrial process control.
+
+**Functional scope**
+
+- Production scheduling and operational calendars.
+- Extrusion monitoring and equipment workflows.
+- Formula management and manufacturing stations.
+- Quality control and operational parameters.
+- Automated reporting and production data analysis.
+
+---
+
+### Enterprise Management Platforms
+
+Development of integrated corporate applications designed to centralize information and simplify internal operations.
+
+**Functional scope**
+
+- Employee services and corporate intranets.
+- Administrative workflows and internal communications.
+- User authentication and role-based authorization.
+- IT support, incident management, and evaluations.
+
+---
+
+### Workforce & Transportation Management
+
+Implementation of digital systems for workforce attendance, operational supervision, and employee transportation.
+
+**Functional scope**
+
+- Shift-based attendance registration.
+- Attendance event validation and absence management.
+- QR-based identification and boarding records.
+- Supervisor dashboards and operational monitoring.
+
+---
+
+### Mobile Asset Management
+
+Development of mobile applications for physical asset control and operational traceability.
+
+**Functional scope**
+
+- Asset identification and scanning.
+- Equipment entry and exit management.
+- Photographic evidence and digital signatures.
+- Movement history and administrative validation.
+
+---
+
+### Digital Identity & Biometric Verification
+
+Development of identity verification workflows integrating document processing, image analysis, and administrative review.
+
+**Functional scope**
+
+- Identity document capture and validation.
+- Facial comparison and image normalization.
+- Liveness detection and verification workflows.
+- User consent and evidence management.
+- Digital certificates and document integrity.
+
+<sub>Internal enterprise projects are presented at a functional level to preserve confidential information and proprietary source code.</sub>
+
+---
+
+## 04 / System Architecture
+
+A conceptual representation of my approach to application design and system integration.
+
 ```mermaid
 flowchart TD
-    A[Business requirements] --> B[Application architecture]
-    B --> C[Frontend / React or Flutter]
-    C --> D[Backend / Laravel or Cloud services]
-    D --> E[(Data layer)]
-    D --> F[REST API integrations]
-    D --> G[PDF and Excel reporting]
-    E --> H[Operational workflows]
-    F --> H
+
+    A["Business Requirements"] --> B["Application Design"]
+
+    B --> C["Web Interfaces"]
+    B --> D["Mobile Interfaces"]
+
+    C --> E["Application Services"]
+    D --> E
+
+    E --> F["Business Rules"]
+    E --> G["Authentication & Authorization"]
+
+    F --> H["Data Persistence"]
     G --> H
+
+    H --> I["Integrations & Reporting"]
+
+    I --> J["Operational Value"]
+
+    classDef primary fill:#061329,stroke:#7896BC,color:#F8FAFC;
+    classDef secondary fill:#102B50,stroke:#6D9BD0,color:#F8FAFC;
+
+    class A,B,J primary;
+    class C,D,E,F,G,H,I secondary;
 ```
-Engineering discipline	Focus
-Application architecture	Modular design and maintainable code
-Security	Authentication, authorization and role-based permissions
-Data engineering	Data modeling, validation and reliable queries
-UX/UI	Responsive, intuitive operational interfaces
-Quality assurance	Functional testing, debugging and regression prevention
-Automation	Reduced manual work and consistent business workflows
 
+### Engineering Principles
 
-05 / Development Methodology
-Understand → Design → Develop → Validate → Improve
-1. Analyze user needs and operational requirements.
-2. Define architecture, data structures, permissions and business rules.
-3. Implement interfaces, backend logic and integrations.
-4. Validate functionality, data integrity and practical usage.
-5. Refactor, optimize and incorporate feedback.
-06 / Research & Continuous Learning
-I'm interested in integrating intelligent technologies into software where they deliver practical value.
-current_focus:
-  - Enterprise Software Architecture
-  - Artificial Intelligence
-  - Computer Vision and Document Intelligence
-  - Application Security
-  - Business Process Automation
-  - Software Quality and Testing
-  - UX/UI Engineering
-07 / GitHub Activity
-Explore my public repositories and development activity directly from my GitHub profile. Enterprise projects may be maintained in private repositories.
-<div align="center">Engineering software with purpose.
-From business requirements to functional digital solutions.
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:102D48,100:1E66A8&height=12" alt="Blue decorative footer" /></div>
+| Principle | Application |
+|:---|:---|
+| Maintainability | Clear structures and organized responsibilities |
+| Data Integrity | Reliable validation and consistent information |
+| Security | Protection of information and controlled access |
+| Usability | Interfaces aligned with actual user needs |
+| Scalability | Architecture prepared for future requirements |
+| Software Quality | Testing, debugging, and technical documentation |
+
+---
+
+## 05 / Research & Innovation
+
+My current interests extend beyond traditional application development. I am exploring how intelligent technologies can contribute to more sophisticated and efficient digital systems.
+
+| Research Area | Exploration |
+|:---|:---|
+| Artificial Intelligence | Intelligent systems and decision support |
+| Neural Networks | Learning models and pattern recognition |
+| Computer Vision | Visual analysis and biometric processing |
+| Document Intelligence | Information extraction and interpretation |
+| Application Security | Digital trust and information protection |
+
+---
+
+## 06 / Beyond Engineering
+
+I am naturally curious and enjoy exploring the relationship between technology, logic, design, and creativity.
+
+Outside software development, I have a particular interest in:
+
+- Electronic and orchestral music.
+- Piano, strings, and experimental compositions.
+- Visual design and digital experiences.
+- Scientific and technological discoveries.
+
+I appreciate ideas that challenge conventional thinking and open new possibilities.
+
+---
+
+<div align="center">
+
+### Build with logic. Create with intention.
+
+<sub>Independent thinking · Technical curiosity · Continuous learning</sub>
+
+<br><br>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:061329,50:0A1D39,100:102B50&height=90&section=footer&text=ARELI%20FLORES&fontSize=18&fontColor=B9D2EE&fontAlignY=55" alt="Areli Flores" />
+
+</div>
