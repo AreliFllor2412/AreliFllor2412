@@ -1,388 +1,77 @@
- <div align="center">
+div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:102D48,100:1E66A8&height=160&text=Areli%20Flores&fontColor=FFFFFF&fontSize=48&fontAlignY=43&desc=Full%20Stack%20Software%20Developer&descAlignY=73&descSize=19" alt="Areli Flores — Full Stack Software Developer" />Enterprise Applications · Software Engineering · Process Automation
 
-# 👩‍💻 Areli Flores
+Building reliable software for real-world business operations.
 
-### Full Stack Software Developer | Enterprise Applications
+Mexico · Web & Mobile Development · Enterprise Systems
+</div>01 / Engineering Profile
+I'm a Full Stack Software Developer focused on enterprise applications, internal platforms, and operational automation. I translate business requirements into maintainable software, combining backend engineering, intuitive interfaces, data management, and system integrations.
 
-**Designing and developing software that connects technology with real business operations.**
+My work spans the complete development lifecycle: requirements analysis, architecture, implementation, testing, and continuous improvement.
+02 / Technology Stack
+Domain	Technologies
+Frontend	React · JavaScript · Inertia.js · HTML · CSS · Tailwind CSS · Vite
+Backend	Laravel · PHP · Python · REST APIs
+Mobile	Flutter · Dart · Android
+Data & Cloud	MySQL · SQLite · Firebase · Cloud Firestore
+Tools & Infrastructure	Git · GitHub · VS Code · Visual Studio · IntelliJ IDEA · IIS · Windows · Postman · PowerShell
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=500&size=19&pause=1800&color=5B8DEF&center=true&vCenter=true&width=720&lines=Full+Stack+Software+Development;Enterprise+Systems+%26+Architecture;Laravel+%7C+React+%7C+Flutter;Business+Process+Automation;Building+Solutions+That+Matter" />
-
-`Software Engineering` · `Enterprise Systems` · `Process Automation` · `UX/UI`
-
-</div>
-
----
-
-## 01. About Me
-
-I'm **Areli Flores**, a Full Stack Software Developer based in Mexico, specializing in the development of business-oriented applications and internal enterprise platforms.
-
-My work focuses on transforming operational requirements into functional, maintainable, and intuitive digital solutions.
-
-I have experience developing systems that support:
-
-- Human Resources and employee management.
-- Production and operational workflows.
-- Workforce attendance and shift management.
-- Asset tracking and mobile operations.
-- Identity verification and document processing.
-- Reporting, access control, and process automation.
-
-I enjoy working across the complete software development lifecycle, from understanding business requirements and designing data structures to implementing backend services, developing user interfaces, and validating solutions.
-
-> **Good software is not defined by how many features it has, but by how effectively it solves a problem.**
-
----
-
-## 02. Technical Stack
 
 <div align="center">
-
-### Frontend Development
-
-<img src="https://skillicons.dev/icons?i=react,js,html,css,tailwind,vite" />
-
-`React` · `JavaScript` · `Inertia.js` · `Tailwind CSS` · `Vite`
-
-### Backend Development
-
-<img src="https://skillicons.dev/icons?i=laravel,php,python" />
-
-`Laravel` · `PHP` · `Python` · `REST APIs`
-
-### Mobile Development
-
-<img src="https://skillicons.dev/icons?i=flutter,dart" />
-
-`Flutter` · `Dart` · `Android Applications`
-
-### Databases & Cloud
-
-<img src="https://skillicons.dev/icons?i=mysql,sqlite,firebase" />
-
-`MySQL` · `SQLite` · `Firebase` · `Cloud Firestore`
-
-### Tools & Development Environment
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,idea" />
-
-`Git` · `GitHub` · `VS Code` · `Visual Studio` · `IntelliJ IDEA`
-
-`Windows` · `IIS` · `Postman` · `PowerShell`
-
-</div>
-
----
-
-## 03. Engineering Expertise
-
-| Area | Focus |
-|---|---|
-| Full Stack Development | Frontend, backend, databases and integrations |
-| Enterprise Applications | Internal systems and organizational workflows |
-| Software Architecture | Modular applications and maintainable structures |
-| Database Engineering | Data modeling, queries and information management |
-| Authentication & Authorization | User management, roles and access permissions |
-| Process Automation | Digital workflows and operational optimization |
-| Reporting Systems | PDF, Excel and operational data exports |
-| UX/UI Engineering | Responsive, accessible and intuitive interfaces |
-| Mobile Applications | Flutter applications for operational environments |
-| Quality Assurance | Functional testing, validation and debugging |
-
----
-
-## 04. Selected Development Experience
-
-### 🏢 Enterprise Human Resources Platform
-
-Development and continuous improvement of a corporate platform integrating employee services and administrative workflows.
-
-**Functional modules**
-
-- Employee information and internal directory.
-- Vacation, leave and rest-day management.
-- Role-based access and administrative permissions.
-- IT support requests and incident tracking.
-- Internal announcements and communications.
-- Employee evaluations and questionnaires.
-- Operational dashboards and reporting.
-
-**Engineering focus**
-
-`Business Rules` · `Role-Based Access` · `Modular Architecture` · `PDF/Excel Reporting`
-
-**Stack:** Laravel · React · Inertia.js · Tailwind CSS · MySQL
-
----
-
-### 🏭 Production & Operational Systems
-
-Development and maintenance of solutions supporting manufacturing and organizational processes.
-
-**Functional areas**
-
-- Production information management.
-- Product formulas and operational records.
-- Manufacturing stations and process tracking.
-- Business rule implementation.
-- Operational documentation.
-- Data processing and reporting.
-
-**Engineering focus**
-
-`Production Workflows` · `Business Logic` · `Data Integrity` · `Process Optimization`
-
-**Stack:** Laravel · PHP · React · MySQL
-
----
-
-### ⏱️ Workforce Attendance Management
-
-Development of a web-based attendance system designed for supervisors and shift-based operations.
-
-**Core functionality**
-
-- Employee and supervisor management.
-- Attendance registration by shift.
-- Clock-in and clock-out records.
-- Meal breaks and return tracking.
-- Late arrivals, absences and additional shifts.
-- Attendance consultation and reporting.
-
-**Engineering focus**
-
-`Shift Management` · `Firestore` · `Workflow Design` · `Operational UX`
-
-**Stack:** React · Firebase · Cloud Firestore · Tailwind CSS
-
----
-
-### 📱 Mobile Asset Management
-
-Development of a mobile application supporting physical asset control and security operations.
-
-**Core functionality**
-
-- Asset identification and scanning.
-- Equipment entry and exit tracking.
-- Photographic evidence collection.
-- Asset movement records.
-- Operational status monitoring.
-- Integration with backend services.
-
-**Engineering focus**
-
-`Mobile Development` · `REST APIs` · `Asset Tracking` · `Evidence Management`
-
-**Stack:** Flutter · Dart · Laravel · REST APIs
-
----
-
-### 🪪 Digital Identity Verification
-
-Development of a document-based identity verification workflow with camera integration and administrative review.
-
-**Core functionality**
-
-- User consent management.
-- Identity document capture.
-- Front and back document processing.
-- Image quality validation.
-- OCR-assisted information analysis.
-- Administrative verification workflow.
-- Digital verification certificates.
-
-**Engineering focus**
-
-`Document Processing` · `Image Capture` · `Identity Workflows` · `Data Privacy`
-
-**Stack:** Laravel · React · SQLite · JavaScript
-
----
-
-### 🚌 Transportation & Boarding Control
-
-Development of a system for managing employee transportation and boarding records.
-
-**Core functionality**
-
-- QR-based employee identification.
-- Transportation route management.
-- Boarding registration.
-- Vehicle capacity monitoring.
-- Operational incident reporting.
-- Role-based access for operators and supervisors.
-
-**Engineering focus**
-
-`QR Integration` · `Real-Time Workflows` · `Operational Monitoring` · `Access Control`
-
-**Stack:** Laravel · React · Inertia.js · MySQL
-
----
-
-## 05. My Approach to Software Engineering
-
-<div align="center">
-
-### `UNDERSTAND → DESIGN → DEVELOP → VALIDATE → IMPROVE`
-
-</div>
-
-I believe software development starts with understanding the process, not writing the first line of code.
-
-My approach combines technical implementation with operational understanding.
-
-**01 — Understand the problem**
-
-Identify user needs, business requirements, existing limitations and opportunities for improvement.
-
-**02 — Design the solution**
-
-Define architecture, data structures, permissions, business rules and user experience.
-
-**03 — Develop the system**
-
-Implement backend logic, frontend interfaces, database operations and integrations.
-
-**04 — Validate functionality**
-
-Test workflows, review errors, verify data integrity and evaluate the system in practical scenarios.
-
-**05 — Improve continuously**
-
-Refactor, simplify interactions, optimize processes and incorporate feedback.
-
----
-
-## 06. Software Architecture & Business Logic
-
-My development experience includes working with interconnected application layers:
-
-```text
-                    BUSINESS REQUIREMENTS
-                             |
-                             v
-                     SYSTEM ARCHITECTURE
-                             |
-           +-----------------+-----------------+
-           |                 |                 |
-           v                 v                 v
-        FRONTEND           BACKEND          DATABASE
-           |                 |                 |
-       React / UI        Laravel / PHP      MySQL / SQLite
-           |                 |                 |
-           +-----------------+-----------------+
-                             |
-                             v
-                       INTEGRATIONS
-                             |
-                 +-----------+-----------+
-                 |                       |
-                 v                       v
-             REST APIs              REPORTING
-                                     PDF / Excel
-                             |
-                             v
-                    OPERATIONAL VALUE
+  <img src="https://skillicons.dev/icons?i=laravel,php,react,js,html,css,tailwind,vite,flutter,dart,mysql,sqlite,firebase,python,git,github,vscode&perline=9" alt="Technology stack" />
+</div>03 / Selected Engineering Experience
+System	Scope & Engineering Focus	Stack
+Enterprise HR Platform	Employee services, administrative workflows, IT support, evaluations, role-based access and reporting.	Laravel · React · Inertia.js · MySQL
+Manufacturing & Production	Production records, product formulas, manufacturing stations, business rules and operational reporting.	Laravel · PHP · React · MySQL
+Workforce Attendance	Shift management, attendance events, meal breaks, absences and supervisor workflows.	React · Firebase · Firestore
+Mobile Asset Management	Asset scanning, entry and exit records, photographic evidence and API integration.	Flutter · Dart · Laravel
+Digital Identity Verification	Consent, document capture, image validation, OCR-assisted analysis, administrative review and certificates.	Laravel · React · SQLite
+Transportation & Boarding	QR identification, route management, boarding records, capacity monitoring and access control.	Laravel · React · Inertia.js · MySQL
+
+
+Project descriptions focus on functionality and engineering scope rather than proprietary implementation details.
+
+04 / Software Architecture
+My approach emphasizes separation of responsibilities, modular components, data integrity and maintainability.
+```mermaid
+flowchart TD
+    A[Business requirements] --> B[Application architecture]
+    B --> C[Frontend / React or Flutter]
+    C --> D[Backend / Laravel or Cloud services]
+    D --> E[(Data layer)]
+    D --> F[REST API integrations]
+    D --> G[PDF and Excel reporting]
+    E --> H[Operational workflows]
+    F --> H
+    G --> H
 ```
+Engineering discipline	Focus
+Application architecture	Modular design and maintainable code
+Security	Authentication, authorization and role-based permissions
+Data engineering	Data modeling, validation and reliable queries
+UX/UI	Responsive, intuitive operational interfaces
+Quality assurance	Functional testing, debugging and regression prevention
+Automation	Reduced manual work and consistent business workflows
 
-**Key engineering principles**
 
-- Maintainable and modular code.
-- Clear separation of responsibilities.
-- Reliable data structures.
-- Secure authentication and authorization.
-- Consistent user experiences.
-- Practical solutions aligned with business requirements.
-
----
-
-## 07. Artificial Intelligence & Emerging Technologies
-
-I'm interested in exploring how artificial intelligence can complement traditional software engineering and improve operational processes.
-
-My areas of interest include:
-
-- **Computer Vision:** Image analysis and visual information processing.
-- **Document Intelligence:** Extracting and validating information from documents.
-- **Process Automation:** Reducing repetitive administrative tasks.
-- **Data Analysis:** Transforming operational data into useful information.
-- **Decision Support:** Developing tools that assist users in complex workflows.
-- **Application Security:** Strengthening information protection and system reliability.
-
-> My goal is to integrate intelligent technologies where they provide practical value, rather than adding complexity without a clear purpose.
-
----
-
-## 08. Continuous Learning
-
-Software engineering is constantly evolving, and I actively work on strengthening my technical capabilities.
-
-```yaml
+05 / Development Methodology
+Understand → Design → Develop → Validate → Improve
+1. Analyze user needs and operational requirements.
+2. Define architecture, data structures, permissions and business rules.
+3. Implement interfaces, backend logic and integrations.
+4. Validate functionality, data integrity and practical usage.
+5. Refactor, optimize and incorporate feedback.
+06 / Research & Continuous Learning
+I'm interested in integrating intelligent technologies into software where they deliver practical value.
 current_focus:
   - Enterprise Software Architecture
-  - Full Stack Application Development
-  - Application Security
   - Artificial Intelligence
-  - Computer Vision
-  - Process Automation
-  - UX/UI Engineering
+  - Computer Vision and Document Intelligence
+  - Application Security
+  - Business Process Automation
   - Software Quality and Testing
-
-development_principles:
-  - Understand before implementing
-  - Keep solutions maintainable
-  - Prioritize usability
-  - Protect information
-  - Automate repetitive processes
-  - Continuously improve
-```
-
----
-
-## 09. Developer Profile
-
-```yaml
-developer:
-  name: Areli Flores
-  role: Full Stack Software Developer
-  location: Mexico
-
-  primary_stack:
-    backend: Laravel / PHP
-    frontend: React / Inertia.js / Tailwind CSS
-    mobile: Flutter / Dart
-    databases: MySQL / SQLite / Firestore
-
-  specialization:
-    - Enterprise Applications
-    - Business Process Automation
-    - Operational Systems
-    - Software Architecture
-    - Full Stack Development
-
-  interests:
-    - Artificial Intelligence
-    - Computer Vision
-    - Application Security
-    - User Experience
-    - Data Processing
-
-  philosophy: "Technology should solve real problems."
-```
-
----
-
-<div align="center">
-
-### Let's Build Software That Matters
-
-I believe the best technology is the kind that simplifies work, connects information, and makes everyday processes more efficient.
-
-**From business requirements to functional digital solutions.**
-
-`ARELI FLORES` · `FULL STACK SOFTWARE DEVELOPER` · `MEXICO`
-
-</div>
+  - UX/UI Engineering
+07 / GitHub Activity
+Explore my public repositories and development activity directly from my GitHub profile. Enterprise projects may be maintained in private repositories.
+<div align="center">Engineering software with purpose.
+From business requirements to functional digital solutions.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:102D48,100:1E66A8&height=12" alt="Blue decorative footer" /></div>
