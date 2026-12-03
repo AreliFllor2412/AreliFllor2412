@@ -1,170 +1,226 @@
 
+<!-- ====================================================== -->
+<!-- ARELI FLORES | SOFTWARE ENGINEERING PORTFOLIO           -->
+<!-- ====================================================== -->
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:061329,50:0A1D39,100:102B50&height=240&section=header&text=Areli%20Flores&fontSize=62&fontColor=F8FAFC&fontAlignY=40&desc=Full%20Stack%20Software%20Developer&descSize=22&descAlignY=65" alt="Areli Flores — Full Stack Software Developer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:061329,100:102B50&height=240&section=header&text=Areli%20Flores&fontSize=62&fontColor=F8FAFC&animation=fadeIn&fontAlignY=40&desc=Full%20Stack%20Software%20Developer&descSize=22&descAlignY=65" alt="Areli Flores - Software Developer" />
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1800&color=6D9BD0&center=true&vCenter=true&width=650&height=50&lines=Engineering+with+purpose.;Logic+meets+creativity.;Building+digital+solutions.;Always+learning.+Always+improving." alt="Engineering philosophy" />
+
+**ENTERPRISE APPLICATIONS · INDUSTRIAL SYSTEMS · DIGITAL INNOVATION**
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=500&size=18&pause=2500&color=6D9BD0&center=true&vCenter=true&width=650&lines=Engineering+with+purpose.;Designing+with+intention.;Learning+without+limits." alt="Professional philosophy" />
+<a href="#01--engineering-profile">Profile</a>
+&nbsp; · &nbsp;
+<a href="#02--technical-ecosystem">Technology</a>
+&nbsp; · &nbsp;
+<a href="#03--engineering-portfolio">Portfolio</a>
+&nbsp; · &nbsp;
+<a href="#04--system-architecture">Architecture</a>
+&nbsp; · &nbsp;
+<a href="#05--research-and-innovation">Research</a>
 
 </div>
 
 ---
 
-## 01 / About Me
+## 01 / Engineering Profile
 
-I am a **Full Stack Software Developer based in Mexico**, focused on creating digital solutions for enterprise and industrial environments.
+I am a **Full Stack Software Developer based in Mexico**, focused on designing and developing digital solutions for enterprise and industrial environments.
 
-My approach combines analytical thinking, creativity, and technical precision. I enjoy understanding complex problems, questioning existing processes, and designing solutions that make everyday operations more efficient.
+I enjoy understanding how systems work, questioning conventional processes, and finding more efficient ways to solve complex problems.
 
-Beyond implementation, I am interested in understanding the reasoning behind every technical decision — from application structure to the smallest details of user interaction.
+My development experience combines business requirements, application architecture, backend services, data management, and user interface design.
 
-> Curiosity drives my learning. Logic guides my decisions. Creativity shapes my solutions.
+> I don't just want software to work. I want to understand how it can work better.
+
+### Professional Focus
+
+| Discipline | Area of Development |
+|:---|:---|
+| Software Engineering | Web and mobile applications |
+| Enterprise Systems | Organizational and operational platforms |
+| Industrial Technology | Manufacturing and production workflows |
+| Digital Transformation | Process automation and system integration |
 
 ---
 
-## 02 / Technology Stack
+## 02 / Technical Ecosystem
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<div align="center">
 
-#### Frontend Engineering
+<img src="https://skillicons.dev/icons?i=laravel,php,react,js,ts,html,css,tailwind,vite,flutter,dart,python,mysql,sqlite,postgres,firebase,docker,git,github,vscode,powershell,windows&theme=dark&perline=11" alt="Technology stack" />
 
-<img src="https://skillicons.dev/icons?i=react,js,ts,html,css,tailwind,vite&theme=dark&perline=7" alt="Frontend technologies" />
+</div>
 
-React · JavaScript · TypeScript · Inertia.js · Tailwind CSS
+<br>
 
-</td>
-<td width="50%" valign="top">
-
-#### Backend Engineering
-
-<img src="https://skillicons.dev/icons?i=laravel,php,python,nodejs&theme=dark" alt="Backend technologies" />
-
-Laravel · PHP · Python · Node.js · REST APIs
-
-</td>
-</tr>
-
-<tr>
-<td valign="top">
-
-#### Mobile Development
-
-<img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio&theme=dark" alt="Mobile technologies" />
-
-Flutter · Dart · Android
-
-</td>
-<td valign="top">
-
-#### Data & Cloud
-
-<img src="https://skillicons.dev/icons?i=mysql,sqlite,postgres,firebase,docker&theme=dark" alt="Database and cloud technologies" />
-
-MySQL · SQLite · PostgreSQL · Firebase · Docker
-
-</td>
-</tr>
-
-<tr>
-<td colspan="2" align="center">
-
-#### Infrastructure & Development Tools
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,idea,powershell,windows&theme=dark" alt="Development tools" />
-
-Git · GitHub · Windows Server · IIS · PowerShell
-
-</td>
-</tr>
-</table>
+| Engineering Layer | Technologies |
+|:---|:---|
+| **Frontend** | React, JavaScript, TypeScript, Inertia.js, Tailwind CSS |
+| **Backend** | Laravel, PHP, REST APIs |
+| **Mobile** | Flutter, Dart, Android |
+| **Data** | MySQL, SQLite, PostgreSQL, Cloud Firestore |
+| **Infrastructure** | Windows Server, IIS, Firebase, Docker |
+| **Development** | Git, GitHub, Vite, PowerShell |
 
 ---
 
 ## 03 / Engineering Portfolio
 
-### Manufacturing & Industrial Systems
+Selected projects and development experience across enterprise software, manufacturing environments, and operational systems.
 
-Development of digital solutions supporting manufacturing operations, production planning, and industrial process control.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**Functional scope**
+**01 — INDUSTRIAL ENGINEERING**
 
-- Production scheduling and operational calendars.
-- Extrusion monitoring and equipment workflows.
-- Formula management and manufacturing stations.
-- Quality control and operational parameters.
-- Automated reporting and production data analysis.
+### Manufacturing & Production Systems
 
----
+Digital platforms supporting manufacturing processes and production planning.
 
-### Enterprise Management Platforms
+**Development scope**
 
-Development of integrated corporate applications designed to centralize information and simplify internal operations.
+- Production calendars and scheduling.
+- Extrusion monitoring.
+- Manufacturing stations.
+- Formula management.
+- Quality control parameters.
+- Operational dashboards.
 
-**Functional scope**
+**Objective:** Improve production visibility and information management.
 
-- Employee services and corporate intranets.
-- Administrative workflows and internal communications.
-- User authentication and role-based authorization.
-- IT support, incident management, and evaluations.
+</td>
+<td width="50%" valign="top">
 
----
+**02 — ENTERPRISE SOFTWARE**
 
-### Workforce & Transportation Management
+### Corporate Intranet
 
-Implementation of digital systems for workforce attendance, operational supervision, and employee transportation.
+Integrated applications designed to centralize employee services and organizational processes.
 
-**Functional scope**
+**Development scope**
 
-- Shift-based attendance registration.
-- Attendance event validation and absence management.
-- QR-based identification and boarding records.
-- Supervisor dashboards and operational monitoring.
+- Internal communications.
+- Employee directories.
+- Administrative workflows.
+- Roles and permissions.
+- IT support management.
+- Employee evaluations.
 
----
+**Objective:** Connect employees, information, and internal services.
 
-### Mobile Asset Management
+</td>
+</tr>
 
-Development of mobile applications for physical asset control and operational traceability.
+<tr>
+<td width="50%" valign="top">
 
-**Functional scope**
+**03 — WORKFORCE TECHNOLOGY**
 
-- Asset identification and scanning.
-- Equipment entry and exit management.
-- Photographic evidence and digital signatures.
-- Movement history and administrative validation.
+### Attendance Management
 
----
+Digital systems supporting employee attendance and shift-based operations.
 
-### Digital Identity & Biometric Verification
+**Development scope**
 
-Development of identity verification workflows integrating document processing, image analysis, and administrative review.
+- Attendance registration.
+- Shift validation.
+- Absence and late-arrival records.
+- Supervisor management.
+- Evidence collection.
+- Operational reports.
 
-**Functional scope**
+**Objective:** Improve workforce traceability and supervision.
 
-- Identity document capture and validation.
-- Facial comparison and image normalization.
-- Liveness detection and verification workflows.
-- User consent and evidence management.
-- Digital certificates and document integrity.
+</td>
+<td width="50%" valign="top">
 
-<sub>Internal enterprise projects are presented at a functional level to preserve confidential information and proprietary source code.</sub>
+**04 — MOBILE ENGINEERING**
+
+### Physical Asset Management
+
+Mobile applications developed for asset control and operational traceability.
+
+**Development scope**
+
+- Asset identification.
+- Equipment entry and exit.
+- Photographic evidence.
+- Digital signatures.
+- Movement history.
+- Backend API integration.
+
+**Objective:** Maintain structured and reliable asset records.
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+**05 — DIGITAL TRUST**
+
+### Identity & Biometric Verification
+
+Digital verification workflows integrating document processing and facial analysis.
+
+**Development scope**
+
+- Identity document capture.
+- Facial comparison.
+- Image normalization.
+- Liveness detection.
+- Administrative validation.
+- Digital verification certificates.
+
+**Objective:** Develop reliable and traceable identity workflows.
+
+</td>
+<td width="50%" valign="top">
+
+**06 — OPERATIONAL TECHNOLOGY**
+
+### Transportation Systems
+
+Digital solutions supporting employee transportation and boarding management.
+
+**Development scope**
+
+- QR-based identification.
+- Boarding registration.
+- Transportation routes.
+- Operational monitoring.
+- Vehicle capacity control.
+- Incident reporting.
+
+**Objective:** Digitize transportation processes and improve operational control.
+
+</td>
+</tr>
+</table>
+
+<sub>Enterprise projects are described at a functional level to preserve confidential information and proprietary source code.</sub>
 
 ---
 
 ## 04 / System Architecture
 
-A conceptual representation of my approach to application design and system integration.
+My approach to application architecture is based on separation of responsibilities, structured business logic, reliable data, and maintainable integrations.
 
 ```mermaid
 flowchart TD
 
-    A["Business Requirements"] --> B["Application Design"]
+    A["Business Requirements"]
 
-    B --> C["Web Interfaces"]
-    B --> D["Mobile Interfaces"]
+    A --> B["Application Architecture"]
+
+    B --> C["Web Applications"]
+    B --> D["Mobile Applications"]
 
     C --> E["Application Services"]
     D --> E
@@ -175,67 +231,164 @@ flowchart TD
     F --> H["Data Persistence"]
     G --> H
 
-    H --> I["Integrations & Reporting"]
+    H --> I["External Integrations"]
+    H --> J["Operational Reporting"]
 
-    I --> J["Operational Value"]
+    I --> K["Business Value"]
+    J --> K
 
     classDef primary fill:#061329,stroke:#7896BC,color:#F8FAFC;
     classDef secondary fill:#102B50,stroke:#6D9BD0,color:#F8FAFC;
 
-    class A,B,J primary;
-    class C,D,E,F,G,H,I secondary;
+    class A,B,K primary;
+    class C,D,E,F,G,H,I,J secondary;
 ```
 
 ### Engineering Principles
 
-| Principle | Application |
+| Principle | Implementation |
 |:---|:---|
-| Maintainability | Clear structures and organized responsibilities |
-| Data Integrity | Reliable validation and consistent information |
-| Security | Protection of information and controlled access |
-| Usability | Interfaces aligned with actual user needs |
-| Scalability | Architecture prepared for future requirements |
-| Software Quality | Testing, debugging, and technical documentation |
+| **Maintainability** | Modular structures and reusable components |
+| **Data Integrity** | Consistent information and reliable validation |
+| **Security** | Authentication, authorization, and controlled access |
+| **User Experience** | Interfaces aligned with operational requirements |
+| **Reliability** | Functional testing and error management |
+| **Extensibility** | Structures adaptable to future requirements |
+
+### Development Lifecycle
+
+<div align="center">
+
+`01. ANALYZE` → `02. DESIGN` → `03. DEVELOP` → `04. VALIDATE` → `05. IMPROVE`
+
+</div>
+
+Understanding the problem is the first step. Every implementation should respond to a real requirement and provide a practical solution.
 
 ---
 
-## 05 / Research & Innovation
+## 05 / Research and Innovation
 
-My current interests extend beyond traditional application development. I am exploring how intelligent technologies can contribute to more sophisticated and efficient digital systems.
+My interests extend beyond traditional software development. I am exploring intelligent technologies and their potential applications in operational and enterprise environments.
 
-| Research Area | Exploration |
-|:---|:---|
-| Artificial Intelligence | Intelligent systems and decision support |
-| Neural Networks | Learning models and pattern recognition |
-| Computer Vision | Visual analysis and biometric processing |
-| Document Intelligence | Information extraction and interpretation |
-| Application Security | Digital trust and information protection |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### Artificial Intelligence
+
+Intelligent applications, computational reasoning, and decision-support systems.
+
+### Neural Networks
+
+Learning architectures, interconnected models, and pattern recognition.
+
+### Computer Vision
+
+Visual information processing, facial analysis, and image interpretation.
+
+</td>
+<td width="50%" valign="top">
+
+### Document Intelligence
+
+Information extraction, document analysis, and digital validation.
+
+### Intelligent Automation
+
+Optimization of repetitive and complex operational processes.
+
+### Application Security
+
+Information protection, digital trust, and reliable system design.
+
+</td>
+</tr>
+</table>
+
+**Current learning direction**
+
+Exploring the foundations of intelligent systems, neural architectures, and their integration into practical software solutions.
 
 ---
 
-## 06 / Beyond Engineering
+## 06 / Engineering Practices
 
-I am naturally curious and enjoy exploring the relationship between technology, logic, design, and creativity.
+<details>
+<summary><b>Application Development</b></summary>
 
-Outside software development, I have a particular interest in:
+<br>
 
-- Electronic and orchestral music.
-- Piano, strings, and experimental compositions.
-- Visual design and digital experiences.
-- Scientific and technological discoveries.
+- Requirements analysis.
+- Modular application structures.
+- Backend service implementation.
+- Responsive interface development.
+- REST API integration.
+- Database design and management.
 
-I appreciate ideas that challenge conventional thinking and open new possibilities.
+</details>
+
+<details>
+<summary><b>Software Quality and Validation</b></summary>
+
+<br>
+
+- Unit and functional testing.
+- Workflow validation.
+- Error handling.
+- Debugging and performance analysis.
+- Data consistency verification.
+- Technical documentation.
+
+</details>
+
+<details>
+<summary><b>Infrastructure and Deployment</b></summary>
+
+<br>
+
+- Windows Server environments.
+- IIS application deployment.
+- Environment configuration.
+- Git version control.
+- Dependency management.
+- Cloud service integration.
+
+</details>
+
+---
+
+## 07 / Beyond the Code
+
+Technology is only one part of my curiosity.
+
+I enjoy exploring the relationship between logic, science, creativity, and design. I appreciate ideas that challenge conventional thinking and allow me to discover new perspectives.
+
+| Creative Interests | Intellectual Interests |
+|:---|:---|
+| Electronic and orchestral music | Scientific discoveries |
+| Piano and violin compositions | Artificial intelligence |
+| Digital and visual design | Computational systems |
+| Experimental music | Emerging technologies |
+
+Music is also part of my creative process, particularly compositions that combine classical instruments with electronic elements and deep bass.
 
 ---
 
 <div align="center">
 
-### Build with logic. Create with intention.
+### Logic. Creativity. Continuous Improvement.
 
-<sub>Independent thinking · Technical curiosity · Continuous learning</sub>
+**Build with logic. Design with intention. Stay curious.**
+
+<br>
+
+<sub>ARELI FLORES / SOFTWARE ENGINEERING / MEXICO</sub>
 
 <br><br>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:061329,50:0A1D39,100:102B50&height=90&section=footer&text=ARELI%20FLORES&fontSize=18&fontColor=B9D2EE&fontAlignY=55" alt="Areli Flores" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:061329,100:102B50&height=110&section=footer" alt="Portfolio footer" />
 
 </div>
+
+<!-- END OF PROFILE -->
